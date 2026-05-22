@@ -12,7 +12,7 @@ function Reveal({
 }: {
   children: React.ReactNode
   delay?: 0 | 1 | 2 | 3 | 4
-  tag?: keyof JSX.IntrinsicElements
+  tag?: keyof React.JSX.IntrinsicElements
 }) {
   const [visible, setVisible] = useState(false)
   const ref = useRef<HTMLElement>(null)
